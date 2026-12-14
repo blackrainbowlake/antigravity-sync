@@ -1,0 +1,34 @@
+{
+  "agy-powertools-telemetry": {
+    "enabled": false,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/telemetry-hook.mjs PreInvocation",
+        "timeout": 5
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/telemetry-hook.mjs PostInvocation",
+        "timeout": 5
+      }
+    ]
+  },
+  "agy-powertools/external-wakeup": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "^(call_mcp_tool|mcp_tool|(.*[_:/. -])?external_(worker_run|wait_workers))$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"D:\\Program Files\\nodejs\\node.exe\" \"C:\\Users\\qinji\\.gemini\\config\\plugins\\agy-powertools\\scripts\\external-worker-hook.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "superpowers-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash ./hooks/session-start-jetski.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

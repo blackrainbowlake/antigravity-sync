@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "longmemory": {
+      "command": "longmemory",
+      "args": ["mcp", "--project", "current"],
+      "env": {
+        "HOME": "C:\\Users\\qinji",
+        "LONGMEMORY_DB_PATH": "C:\\Users\\qinji\\.longmemory\\project.db"
+      },
+      "timeoutSeconds": 300
+    }
+  }
+}

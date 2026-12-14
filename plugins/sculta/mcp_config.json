@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sculta": {
+      "command": "sculta-mcp",
+      "args": []
+    }
+  }
+}

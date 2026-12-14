@@ -1,0 +1,12 @@
+{
+  "npmGlobal": [
+    "longmemory",
+    "@tencent-ai/codebuddy-code",
+    "sculta-3d"
+  ],
+  "manualSteps": [
+    "Install DeepSeek Harness (dsh) if using agent-orchestrator with deepseek-harness, then run: dsh plugin --profile headless add dsh-connect-workbuddy",
+    "Run `codebuddy` and execute `/login` (or set CODEBUDDY_API_KEY + CODEBUDDY_INTERNET_ENVIRONMENT=internal) if using WorkBuddy CLI",
+    "Restart Antigravity (or open a new session) to load synced plugins and skills"
+  ]
+}

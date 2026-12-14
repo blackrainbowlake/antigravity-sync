@@ -1,0 +1,17 @@
+{
+  "name": "sculta",
+  "displayName": "Sculta 3D",
+  "version": "0.4.6",
+  "description": "Lightweight pure-Rust headless 3D polyhedral modeling engine for AI agents — MCP server (eval, inspect, tx, export) and Sculta-Pipe modeling skill.",
+  "author": {
+    "name": "wrong-nebula",
+    "url": "https://github.com/wrong-nebula"
+  },
+  "homepage": "https://github.com/wrong-nebula/sculta",
+  "repository": "https://github.com/wrong-nebula/sculta",
+  "suggestedPrompts": [
+    "用 Sculta 建一个带圆角和安装孔的 3D 法兰盘并输出四视图 PNG 预览",
+    "导出当前 3D 模型为 GLB、STEP 和带尺寸标注的 SVG 工程蓝图",
+    "检查已有 STL/GLB 模型的流形水密性与壁厚特征"
+  ]
+}
